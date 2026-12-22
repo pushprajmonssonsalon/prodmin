@@ -3,7 +3,8 @@ import { salonTypes } from "../utils/roles";
 
 const baseUrl = process.env.REACT_APP_API_URL || `https://app.smartsalon.in`;
 const baseUrl2 = baseUrl;
-const baseUrl3 = process.env.REACT_APP_WEBSITE_API_URL || `https://www.monsoonsalon.com/api`;
+const baseUrl3 =
+  process.env.REACT_APP_WEBSITE_API_URL || `https://www.monsoonsalon.com/api`;
 const baseUrl4 = baseUrl3;
 
 const LOGIN_USERS = async (payload) => {
@@ -29,7 +30,7 @@ const APP_ORDERS_DETAILS = async (payload) => {
 
   const response = await API_REQUEST(url, "post", payload, authString);
   return response;
-}
+};
 const PARLOUR_UPLOADSPDF = async (payload) => {
   const url = `${baseUrl}/uploadPdf`;
   const authString = localStorage.getItem("crmtoken");
@@ -185,7 +186,6 @@ const GET_SALONS_PAGINATED = async (path, payload) => {
   return response;
 };
 const GET_SALON = async (path, id) => {
-
   let url =
     path === "salonsmart"
       ? `${baseUrl4}/getSingleSalonDetail?id=${id}`
@@ -235,7 +235,6 @@ const CREATE_SERVICE = async (payload) => {
   return response;
 };
 const CREATE_DISTRIBUTER = async (payload) => {
-
   const url = `${baseUrl}/distributer/createDistributer`;
 
   const authString = localStorage.getItem("crmtoken");
@@ -255,7 +254,7 @@ const UPDATE_SALON = async (payload, path) => {
   return response;
 };
 const UPLOAD_SALON_IMAGES = async (payload, id) => {
-  let url = `${baseUrl}/uploadSalonImages/${id}`
+  let url = `${baseUrl}/uploadSalonImages/${id}`;
   // path === "salonsmart"
   //   ? `${baseUrl3}/salon/updateSalon`
   //   : `${baseUrl}/operation/updateParlor`;

@@ -193,7 +193,7 @@ export const salonTypes = {
 };
 export const crmroles = {
   finance,
-  admin: [...finance, ...operations],
+  admin: [...finance, ...operations, { text: "Monsoon Coins", activeItem: "monsoon-coins", icon: <TbCreditCardRefund size={20} /> }],
   operations,
 };
 

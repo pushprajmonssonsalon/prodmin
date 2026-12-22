@@ -1,3 +1,4 @@
+import MonsoonCoins from "./pages/MonsoonCoins";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
@@ -55,6 +56,7 @@ const App = () => {
         <Route path="/crm/login" element={<Login />} />
         <Route path="/franchise/login" element={<Login />} />
         {/* crm routes */}
+        <Route path="/monsoon-coins" element={<PrivateRoute isCrm={true} component={MonsoonCoins} />} />
         <Route
           path="/dash-board"
           element={<PrivateRoute isCrm={true} component={ProDashboard} />}
